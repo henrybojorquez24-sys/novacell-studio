@@ -1,0 +1,6 @@
+{
+  "name": "NovaCell Studio",
+  "description": "Plataforma no-code de creación web con canvas de arrastrar y soltar, base de datos en la nube en tiempo real, despliegue instantáneo, versionado colaborativo, seguridad biométrica y cifrado E2EE con estética neo-espacial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
